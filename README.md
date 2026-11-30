@@ -96,7 +96,6 @@ urlpatterns = [
 ```
 
 ## Output Screenshot
-![Output Screenshot](screenshot.png)
 
 ## SERVER SIDE PROCESSING:
 ![alt text](image-1.png)
